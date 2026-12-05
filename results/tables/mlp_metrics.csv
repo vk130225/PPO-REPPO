@@ -1,0 +1,16 @@
+quantity,value
+training samples,17972
+validation samples,4482
+validation episodes,178
+input features,53
+hidden layers,128x128
+epochs,300
+best validation weighted MSE,0.02626410499215126
+best epoch (from history),98
+final validation weighted MSE,0.03038323111832142
+validation RMSE (unweighted),0.09857956171674515
+"validation RMSE, constant-mean baseline",0.301314084693533
+RMSE ratio baseline / MLP,3.0565573577950946
+per-gain RMSE Kp,0.09942861936149651
+per-gain RMSE Ki,0.08809608659581825
+per-gain RMSE Kd,0.10726984265470622

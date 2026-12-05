@@ -1,0 +1,10 @@
+# Versions marked == are the ones bundled in the project's Windows build (Python 3.11).
+numpy==2.4.6
+torch==2.15.0
+scipy
+pybullet
+PyQt5
+pyqtgraph
+pillow
+# only needed for the scripts in code/ that draw figures
+matplotlib

@@ -1,0 +1,7 @@
+gains,pass_percent
+Fixed nominal,100
+Fixed stiff,100
+PPO direct,0
+REPPO direct,69.54
+MLP candidate,73.85
+Gate output,100

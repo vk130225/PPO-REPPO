@@ -1,0 +1,6 @@
+controller,rms_mm,peak_mm
+Fixed nominal,6.0008,17.113
+PPO,7.3529,20.148
+REPPO,7.8787,20.367
+Full pipeline,5.0545,13.674
+Fixed stiff,2.3975,7.261
