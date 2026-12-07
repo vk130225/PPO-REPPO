@@ -137,12 +137,10 @@ Stability-Aware-Learning-Based-Control/
 │   └── summary.json
 │
 ├── paper/
-│   ├── paper.docx
 │   └── paper.pdf
 │
 └── slides/
-    ├── mlnew.pptx
-    └── mlnew.pdf
+    ├── mlnew.pptx 
 ```
 
 *The directory structure above summarizes the primary project components.*
